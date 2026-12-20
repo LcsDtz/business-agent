@@ -1,5 +1,7 @@
 # Business Agent
 
+> 🎯 **Pourquoi ce projet ?** Ce projet d'agent a pour but de renforcer mon CV et mon portfolio : https://lucas-dentz-portfolio.vercel.app
+
 Assistant métier **conversationnel** pour Claude Code : il transforme des demandes métier en tickets clairs, découpe et priorise des projets, et rédige des comptes rendus. Il fait le lien entre le métier et les développeurs.
 
 Il n'a aucune intégration (Jira, GitLab, GitHub, Trello…) : tout est produit dans la conversation, à vous de copier le résultat dans vos outils.
