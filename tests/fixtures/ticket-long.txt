@@ -1,0 +1,14 @@
+Ticket #98 — Export des factures
+
+Contexte : depuis la création de l'application en 2019, les comptables nous demandent régulièrement des exports. À l'époque on faisait ça à la main avec des requêtes SQL, puis Paul avait fait un script, puis il est parti, et depuis ça pose problème à chaque clôture mensuelle. Lors du dernier comité de pilotage, la direction a rappelé que c'était un irritant majeur. On a aussi eu plusieurs échanges avec le service juridique sur la conservation des documents, mais ce n'est pas le sujet ici.
+
+Description : Il faudrait que, depuis la liste des factures, un utilisateur ayant le rôle « Comptable » puisse cliquer sur un bouton « Exporter » pour télécharger les factures affichées (donc en tenant compte des filtres actifs) au format CSV. Les colonnes attendues sont : numéro, date, client, montant HT, montant TTC, statut. Ça serait bien aussi, à terme, d'avoir un export PDF, mais ce n'est pas demandé pour l'instant. Pour la technique, on pourrait utiliser une librairie ou faire un export en tâche de fond avec une file d'attente, à voir avec l'équipe.
+
+Critères d'acceptation :
+- Le bouton est visible.
+- Le bouton est cliquable.
+- Le fichier est téléchargé.
+- Le fichier est au format CSV.
+- Le fichier contient des données.
+- Les filtres sont respectés.
+- Seuls les comptables voient le bouton.

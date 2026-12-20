@@ -1,0 +1,7 @@
+Projet « Refonte de l'espace client » — informations de la semaine
+- Connexion et inscription : terminées et en production.
+- Page « Mes factures » : développement terminé, en attente de recette côté métier.
+- Page « Mes contrats » : commencée, la moitié des écrans est faite.
+- Notifications par email : pas commencées. Dépendent de la page « Mes contrats » selon Karim.
+- Le métier n'a pas encore fourni les textes des emails.
+- La recette de « Mes factures » devait avoir lieu cette semaine mais Nadia est absente.

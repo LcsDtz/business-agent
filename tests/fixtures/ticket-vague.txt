@@ -1,0 +1,2 @@
+Ticket #214 — Améliorer la recherche
+Les utilisateurs trouvent que la recherche n'est pas pratique. Il faudrait que ce soit mieux et plus rapide, comme sur les autres sites.

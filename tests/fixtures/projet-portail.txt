@@ -1,0 +1,3 @@
+Projet : portail client pour notre service après-vente.
+Les clients doivent pouvoir : se connecter avec leur compte, voir la liste de leurs produits achetés, déclarer une panne sur un produit en joignant des photos, suivre l'état de leurs demandes, et recevoir un email à chaque changement d'état.
+Côté équipe SAV : une liste des demandes à traiter avec changement d'état. Tout est nouveau, rien n'existe encore. Le plus important pour nous est que les clients puissent déclarer une panne ; le suivi et les emails sont secondaires. Les comptes clients existent déjà dans notre CRM, la connexion doit s'appuyer dessus ; Karim ne sait pas encore si le CRM offre une API.

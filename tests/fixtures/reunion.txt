@@ -1,0 +1,11 @@
+Notes de réunion — point projet « Application mobile livreurs »
+Présents : Sophie (produit), Karim (dev), Marc (dev), Nadia (exploitation)
+
+- Sophie rappelle que les livreurs veulent voir leur tournée du jour dès l'ouverture de l'application.
+- Il est décidé de livrer d'abord la tournée du jour, la signature client viendra ensuite.
+- Marc propose de passer à Stripe pour les paiements à la livraison. Pas tranché, Sophie doit en parler à la direction.
+- Karim dit que l'API du fournisseur de cartes n'est pas encore accessible : il n'a pas reçu les identifiants, ce qui bloque le développement de la partie géolocalisation.
+- Nadia demande si les livreurs pourront travailler hors connexion. Personne n'a de réponse pour l'instant.
+- Décision : l'application sera d'abord déployée sur Android uniquement.
+- Actions : Karim relance le fournisseur pour obtenir les identifiants. Nadia prépare la liste des livreurs testeurs. Marc doit chiffrer le mode hors connexion, personne d'autre n'est concerné.
+- Sophie se charge de valider les maquettes de l'écran tournée, mais n'a pas dit quand.
