@@ -1,6 +1,8 @@
 # Business Agent
 
-> 🎯 **Pourquoi ce projet ?** Ce projet d'agent a pour but de renforcer mon CV et mon portfolio : https://lucas-dentz-portfolio.vercel.app
+> 🎯 **Pourquoi cet agent ?** Les demandes métier arrivent souvent incomplètes et coûtent des allers-retours aux développeurs. Cet agent les transforme en tickets clairs et signale ce qui manque.
+>
+> Présenté sur mon [portfolio](https://lucas-dentz-portfolio.vercel.app).
 
 Assistant métier **conversationnel** pour Claude Code : il transforme des demandes métier en tickets clairs, découpe et priorise des projets, et rédige des comptes rendus. Il fait le lien entre le métier et les développeurs.
 
